@@ -1,30 +1,22 @@
-👋 Hi, I’m Mithravind
+# Mithravinda U | Portfolio
 
-I’m a B.Tech student in Artificial Intelligence & Data Science with a strong interest in building practical, data-driven solutions.
-Currently, I’m focused on strengthening my Python, Data Science, and Machine Learning fundamentals by working on hands-on projects and problem-solving platforms like LeetCode.
-I enjoy learning new technologies, experimenting with ideas, and continuously improving my technical skills while building a solid portfolio.
+A moonlit-lotus-pond inspired personal portfolio built as a responsive, single-page website.
 
-🚀 What I’m Working On
-Improving Python programming skills
-Learning Data Science & Machine Learning fundamentals
-Solving problems on LeetCode
-Using Git & GitHub for version control and collaboration
-Building beginner-to-intermediate level projects
+## Preview
+Once GitHub Pages is enabled, the site will be available at:
+https://mithravindau.github.io/mithravinda-portfolio/
 
-🛠️ Skills
-Python
-Data Science (Beginner–Intermediate)
-SQL (Beginner)
-Git & GitHub
+## Built with
+- HTML, CSS and vanilla JavaScript
+- Responsive layout and mobile navigation
+- Animated lake, stars, floating project islands and boat
+- Scroll reveal effects and reduced-motion support
 
-📚 Currently Learning
-Data Analysis & Visualization
-Machine Learning basics
-Writing clean, efficient Python code
+## Sections
+Home · About · Projects · Skills · Journey · Contact
 
-🎯 Goals
-Build meaningful AI & Data Science projects
-Improve problem-solving skills
-Create a strong, job-ready portfolio
+## Run locally
+Open `index.html` in a browser.
 
-✨ Always learning, always building.
+---
+Dream · Build · Explore
